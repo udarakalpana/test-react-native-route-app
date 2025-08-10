@@ -4,12 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c2ddd339-f644-4203-bd71-961abf31e379" name="Changes" comment="Removed unwanted expo routing files.">
-      <change afterPath="$PROJECT_DIR$/App.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/components/HomeScreen.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utilis/navigator/RootStack.tsx" afterDir="false" />
+    <list default="true" id="c2ddd339-f644-4203-bd71-961abf31e379" name="Changes" comment="Removed unwanted components that came from expo.">
+      <change afterPath="$PROJECT_DIR$/components/ProfileScreen.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/HomeScreen.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/HomeScreen.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utilis/navigator/RootStack.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/utilis/navigator/RootStack.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -92,7 +91,17 @@
       <option name="presentableId" value="Default" />
       <updated>1754796948347</updated>
       <workItem from="1754796950522" duration="2511000" />
+      <workItem from="1754799477376" duration="1024000" />
     </task>
+    <task id="LOCAL-00001" summary="Created basic routing using react navigator.">
+      <option name="closed" value="true" />
+      <created>1754799588899</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1754799588899</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -101,6 +110,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initialized fresh project." />
     <MESSAGE value="Removed unwanted expo routing files." />
-    <option name="LAST_COMMIT_MESSAGE" value="Removed unwanted expo routing files." />
+    <MESSAGE value="Created basic routing using react navigator." />
+    <MESSAGE value="Removed unwanted components that came from expo." />
+    <option name="LAST_COMMIT_MESSAGE" value="Removed unwanted components that came from expo." />
   </component>
 </project>
